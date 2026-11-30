@@ -1,0 +1,3 @@
+Original source: https://github.com/Mwxinnn/AA-CLIP.git
+Imported upstream SHA: 53db195f230442aa118c246876c94ba1c76139cc
+Copy type: shallow default-branch snapshot
