@@ -46,3 +46,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: cups | https://github.com/visinf/cups.git | upstream `78fc2739345eead1cf3cb9e6695be69dd7f71745` | license: Apache-2.0
 - **Omitted file >20 MiB**: EdgeTAM/checkpoints/edgetam.pt
 - **IMPORTED**: EdgeTAM | https://github.com/facebookresearch/EdgeTAM.git | upstream `7711e012a30a2402c4eaab637bdb00a521302c91` | license: Apache-2.0
+- **IMPORTED**: LiVOS | https://github.com/uncbiag/LiVOS.git | upstream `8c26cb03f570942a0c9a26f5bf7a8d378fc9ac60` | license: MIT
