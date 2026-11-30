@@ -1,0 +1,3 @@
+Original source: https://github.com/GoatWu/APHQ-ViT.git
+Imported upstream SHA: 84c9fde5fbdf9fc85561ab7c0898b75c8e5ec381
+Copy type: shallow default-branch snapshot
