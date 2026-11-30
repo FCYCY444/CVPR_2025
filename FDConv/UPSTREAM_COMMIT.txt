@@ -1,0 +1,3 @@
+Original source: https://github.com/Linwei-Chen/FDConv.git
+Imported upstream SHA: bf7a33d4f39ac7ea8172158f5628107fcaaba469
+Copy type: shallow default-branch snapshot
