@@ -35,3 +35,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: Dinomaly | https://github.com/guojiajeremy/Dinomaly.git | upstream `1f252be03a918789b19848f0ca37166e7c28dada` | license: Apache-2.0
 - **IMPORTED**: SegMAN | https://github.com/yunxiangfu2001/SegMAN.git | upstream `9ced66ab27f23b0dbc1b0a2fe0ba42e133c55ac8` | license: Apache-2.0
 - **IMPORTED**: MCADS-Decoder | https://github.com/saadwazir/MCADS-Decoder.git | upstream `0bb8a7ec97e938db390def9b7e82b6e5766ea33b` | license: GPL-3.0
+- **IMPORTED**: UniVAD | https://github.com/FantasticGNU/UniVAD.git | upstream `64d32873dda44fad69786834ea5ee1394ef81975` | license: CC BY-NC-SA 4.0（署名、非商业、相同方式共享）

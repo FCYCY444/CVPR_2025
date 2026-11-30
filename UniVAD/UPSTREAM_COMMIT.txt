@@ -1,0 +1,3 @@
+Original source: https://github.com/FantasticGNU/UniVAD.git
+Imported upstream SHA: 64d32873dda44fad69786834ea5ee1394ef81975
+Copy type: shallow default-branch snapshot
