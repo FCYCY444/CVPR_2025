@@ -10,3 +10,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: FIMA-Q | https://github.com/ShiheWang/FIMA-Q.git | upstream `64c4b00a368d7cbbea635cb26bc7f3ab56fb1b26` | license: Apache-2.0
 - **Omitted file >20 MiB**: DINO_Teacher/dinov1/hub/facebookresearch_dino_main/.github/dino.gif
 - **IMPORTED**: DINO_Teacher | https://github.com/TRAILab/DINO_Teacher.git | upstream `44ae126c5d9844752afbd8bdfdd65c92cf713fb1` | license: Apache-2.0
+- **IMPORTED**: DEIM | https://github.com/Intellindust-AI-Lab/DEIM.git | upstream `09d35d53d39ee3145a1e61e3a989b28b9468d1dd` | license: Apache-2.0
