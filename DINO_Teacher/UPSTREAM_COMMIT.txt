@@ -1,0 +1,3 @@
+Original source: https://github.com/TRAILab/DINO_Teacher.git
+Imported upstream SHA: 44ae126c5d9844752afbd8bdfdd65c92cf713fb1
+Copy type: shallow default-branch snapshot
