@@ -1,0 +1,3 @@
+Original source: https://github.com/ShiheWang/FIMA-Q.git
+Imported upstream SHA: 64c4b00a368d7cbbea635cb26bc7f3ab56fb1b26
+Copy type: shallow default-branch snapshot
