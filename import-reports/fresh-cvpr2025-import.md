@@ -49,3 +49,6 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: LiVOS | https://github.com/uncbiag/LiVOS.git | upstream `8c26cb03f570942a0c9a26f5bf7a8d378fc9ac60` | license: MIT
 - **Omitted file >20 MiB**: SSP/RAFT_core/raft-things.pth-no-zip
 - **IMPORTED**: SSP | https://github.com/FraunhoferIVI/SSP.git | upstream `b8dc3a4da9588323cbf78c3d74c310be7f0a0b6a` | license: CC BY-NC-SA 4.0（署名、非商业、相同方式共享）
+
+The remaining 23 source projects are link-only because permission for redistribution was not verified.
+Large binaries, external model weights, third-party datasets, Git LFS objects, git submodules, and upstream commit history may not be part of these copies.
