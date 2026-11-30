@@ -1,0 +1,3 @@
+Original source: https://github.com/microsoft/GETA.git
+Imported upstream SHA: 0518a57021eeed0b6f74eab709730dcf5b0135f1
+Copy type: shallow default-branch snapshot
