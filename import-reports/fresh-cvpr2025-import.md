@@ -16,3 +16,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: FRACAL | https://github.com/kostas1515/FRACAL.git | upstream `d7db1b67686e8b70e78db9c7ccc12e442b0cacca` | license: Apache-2.0
 - **IMPORTED**: AODRaw | https://github.com/lzyhha/AODRaw.git | upstream `4c0f20c96dc6bf4fd64c9a8a5e77ba18d2bcc823` | license: LICENSE: CC BY-NC 4.0；README: CC BY-NC-SA 4.0（上游条款描述不一致；均限制商业用途）
 - **IMPORTED**: cropr | https://github.com/benbergner/cropr.git | upstream `fa259e9030f5fddf4721ac75cdd18561524de6f9` | license: MIT
+- **IMPORTED**: QwT | https://github.com/wujx2001/QwT.git | upstream `8a927da86be764a85b7d552bcdfa937af8211f90` | license: Apache-2.0

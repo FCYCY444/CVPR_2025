@@ -1,0 +1,3 @@
+Original source: https://github.com/wujx2001/QwT.git
+Imported upstream SHA: 8a927da86be764a85b7d552bcdfa937af8211f90
+Copy type: shallow default-branch snapshot
