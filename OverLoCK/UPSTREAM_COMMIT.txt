@@ -1,0 +1,3 @@
+Original source: https://github.com/LMMMEng/OverLoCK.git
+Imported upstream SHA: fb6f22bef264c01be737ff90e88b4c16109e249b
+Copy type: shallow default-branch snapshot

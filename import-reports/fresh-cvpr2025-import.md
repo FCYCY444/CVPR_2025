@@ -11,3 +11,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **Omitted file >20 MiB**: DINO_Teacher/dinov1/hub/facebookresearch_dino_main/.github/dino.gif
 - **IMPORTED**: DINO_Teacher | https://github.com/TRAILab/DINO_Teacher.git | upstream `44ae126c5d9844752afbd8bdfdd65c92cf713fb1` | license: Apache-2.0
 - **IMPORTED**: DEIM | https://github.com/Intellindust-AI-Lab/DEIM.git | upstream `09d35d53d39ee3145a1e61e3a989b28b9468d1dd` | license: Apache-2.0
+- **IMPORTED**: OverLoCK | https://github.com/LMMMEng/OverLoCK.git | upstream `fb6f22bef264c01be737ff90e88b4c16109e249b` | license: Apache-2.0
