@@ -31,3 +31,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **Omitted file >20 MiB**: DarkIR/assets/qualis_realblur_night.jpg
 - **IMPORTED**: DarkIR | https://github.com/cidautai/DarkIR.git | upstream `0910291157ad04f210481a002cf6bb480f6a7f18` | license: MIT
 - **IMPORTED**: PolarNeXt | https://github.com/Sun15194/PolarNeXt.git | upstream `7b65b03a22be21779faee2a6c616b8eb5f771b4d` | license: Apache-2.0
+- **IMPORTED**: SCSegamba | https://github.com/Karl1109/SCSegamba.git | upstream `cc74c4606f03bc308b1ef1c07ef6229f9123c519` | license: Apache-2.0
