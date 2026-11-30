@@ -1,0 +1,3 @@
+Original source: https://github.com/facebookresearch/EdgeTAM.git
+Imported upstream SHA: 7711e012a30a2402c4eaab637bdb00a521302c91
+Copy type: shallow default-branch snapshot

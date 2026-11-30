@@ -44,3 +44,5 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: AnomalyNCD | https://github.com/HUST-SLOW/AnomalyNCD.git | upstream `9351c5daab246ff5db6841fde1689000d4f706f0` | license: MIT
 - **Omitted file >20 MiB**: cups/assets/cups_video.gif
 - **IMPORTED**: cups | https://github.com/visinf/cups.git | upstream `78fc2739345eead1cf3cb9e6695be69dd7f71745` | license: Apache-2.0
+- **Omitted file >20 MiB**: EdgeTAM/checkpoints/edgetam.pt
+- **IMPORTED**: EdgeTAM | https://github.com/facebookresearch/EdgeTAM.git | upstream `7711e012a30a2402c4eaab637bdb00a521302c91` | license: Apache-2.0
