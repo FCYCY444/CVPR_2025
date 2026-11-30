@@ -52,3 +52,27 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 
 The remaining 23 source projects are link-only because permission for redistribution was not verified.
 Large binaries, external model weights, third-party datasets, Git LFS objects, git submodules, and upstream commit history may not be part of these copies.
+
+## Final directory and sample integrity checks
+
+- Source lists: 81 entries, including 19 repeated upstream repositories, deduplicated to **62 distinct projects**.
+- Source snapshots: **39 / 39** licensed projects successfully imported, each with the original license file, `SOURCE.md`, and `UPSTREAM_COMMIT.txt`.
+- Link-only: **23 / 23** projects checked; each contains only `SOURCE.md` and does not mirror upstream source files.
+- Target directory audit: exactly 62 project folders, no extra or missing project directories, no duplicate original `owner/repo` entries in `projects.csv`.
+- Representative Git Blob SHA comparisons: **12 / 12 match** their listed original GitHub source file at verification time:
+  - `GETA/README.md`
+  - `FDConv/README.md`
+  - `GCNet/train.py`
+  - `DEIM/train.py`
+  - `SearchDet_Long_Tail_Object_Detection/binning.py`
+  - `MambaVision/setup.py`
+  - `DarkIR/inference.py`
+  - `SegMAN/train.py`
+  - `UniVAD/modules.py`
+  - `MaskAdapter/train_net_maftp.py`
+  - `EdgeTAM/setup.py`
+  - `SSP/main.py`
+- Oversized files omitted from snapshots: **8**, with paths listed above.
+- GitHub Actions result: **success** — https://github.com/FCYCY444/CVPR_2025/actions/runs/46384761865
+- Licensing caution: `AODRaw` LICENSE and README use different CC license labels; `MDP` HALP-related code, `MambaVision`, `UniVAD`, and `SSP` have non-commercial restrictions, as described in the top-level README.
+- Snapshots are not native GitHub forks and are not guaranteed to include external data, model weights, Git LFS content, upstream submodules, or full version history.
