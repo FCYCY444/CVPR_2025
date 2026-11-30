@@ -32,3 +32,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: DarkIR | https://github.com/cidautai/DarkIR.git | upstream `0910291157ad04f210481a002cf6bb480f6a7f18` | license: MIT
 - **IMPORTED**: PolarNeXt | https://github.com/Sun15194/PolarNeXt.git | upstream `7b65b03a22be21779faee2a6c616b8eb5f771b4d` | license: Apache-2.0
 - **IMPORTED**: SCSegamba | https://github.com/Karl1109/SCSegamba.git | upstream `cc74c4606f03bc308b1ef1c07ef6229f9123c519` | license: Apache-2.0
+- **IMPORTED**: Dinomaly | https://github.com/guojiajeremy/Dinomaly.git | upstream `1f252be03a918789b19848f0ca37166e7c28dada` | license: Apache-2.0

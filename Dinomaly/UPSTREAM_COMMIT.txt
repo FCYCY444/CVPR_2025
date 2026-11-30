@@ -1,0 +1,3 @@
+Original source: https://github.com/guojiajeremy/Dinomaly.git
+Imported upstream SHA: 1f252be03a918789b19848f0ca37166e7c28dada
+Copy type: shallow default-branch snapshot
