@@ -39,3 +39,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: AA-CLIP | https://github.com/Mwxinnn/AA-CLIP.git | upstream `53db195f230442aa118c246876c94ba1c76139cc` | license: Apache-2.0
 - **IMPORTED**: vCLR | https://github.com/Visual-AI/vCLR.git | upstream `aa17e9fecbd108e29aef4c96eb99dba7d8328fd7` | license: MIT
 - **IMPORTED**: LPOSS | https://github.com/vladan-stojnic/LPOSS.git | upstream `e489a7445528922ddfe4e39631ef2fe34827c873` | license: MIT
+- **IMPORTED**: MaskAdapter | https://github.com/hustvl/MaskAdapter.git | upstream `c0516d8a548d90055c3dca7f2a9b4281a4da842f` | license: Apache-2.0

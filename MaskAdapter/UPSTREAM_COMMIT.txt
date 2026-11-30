@@ -1,0 +1,3 @@
+Original source: https://github.com/hustvl/MaskAdapter.git
+Imported upstream SHA: c0516d8a548d90055c3dca7f2a9b4281a4da842f
+Copy type: shallow default-branch snapshot
