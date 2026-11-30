@@ -1,0 +1,3 @@
+Original source: https://github.com/benbergner/cropr.git
+Imported upstream SHA: fa259e9030f5fddf4721ac75cdd18561524de6f9
+Copy type: shallow default-branch snapshot
