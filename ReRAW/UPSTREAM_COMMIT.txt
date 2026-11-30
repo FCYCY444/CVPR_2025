@@ -1,0 +1,3 @@
+Original source: https://github.com/SonyResearch/ReRAW.git
+Imported upstream SHA: e2b7ba2e3a52bcac1c8dcceefdc24ecb0ad18204
+Copy type: shallow default-branch snapshot
