@@ -3,3 +3,4 @@
 Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists are cloned. No upstream scripts are executed.
 
 - **IMPORTED**: GETA | https://github.com/microsoft/GETA.git | upstream `0518a57021eeed0b6f74eab709730dcf5b0135f1` | license: MIT
+- **IMPORTED**: MDP | https://github.com/NVlabs/MDP.git | upstream `cd864bff952411618b6fe4f8c4f6114c0c415d5e` | license: Apache-2.0；含 HALP 相关代码，README 限制其非商业研究/评估用途
