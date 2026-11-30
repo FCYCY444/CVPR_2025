@@ -1,0 +1,3 @@
+Original source: https://github.com/visinf/cups.git
+Imported upstream SHA: 78fc2739345eead1cf3cb9e6695be69dd7f71745
+Copy type: shallow default-branch snapshot

@@ -42,3 +42,5 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: MaskAdapter | https://github.com/hustvl/MaskAdapter.git | upstream `c0516d8a548d90055c3dca7f2a9b4281a4da842f` | license: Apache-2.0
 - **IMPORTED**: BHViT | https://github.com/IMRL/BHViT.git | upstream `4093f5bcea5750e1548ad0b0a4e2920f6caf7cab` | license: MIT
 - **IMPORTED**: AnomalyNCD | https://github.com/HUST-SLOW/AnomalyNCD.git | upstream `9351c5daab246ff5db6841fde1689000d4f706f0` | license: MIT
+- **Omitted file >20 MiB**: cups/assets/cups_video.gif
+- **IMPORTED**: cups | https://github.com/visinf/cups.git | upstream `78fc2739345eead1cf3cb9e6695be69dd7f71745` | license: Apache-2.0
