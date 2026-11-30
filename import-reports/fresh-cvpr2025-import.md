@@ -26,3 +26,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **Omitted file >20 MiB**: GroupMamba/kernels/selective_scan/build/lib.linux-x86_64-cpython-310/selective_scan_cuda_ndstate.cpython-310-x86_64-linux-gnu.so
 - **Omitted file >20 MiB**: GroupMamba/kernels/selective_scan/build/lib.linux-x86_64-cpython-310/selective_scan_cuda_core.cpython-310-x86_64-linux-gnu.so
 - **IMPORTED**: GroupMamba | https://github.com/Amshaker/GroupMamba.git | upstream `c1800ed262e995de3c645348e7e0202e8385f334` | license: MIT
+- **IMPORTED**: HVI-CIDNet | https://github.com/Fediory/HVI-CIDNet.git | upstream `eb43d7d91e9a336c66856824ff9e4603ae41f408` | license: MIT
