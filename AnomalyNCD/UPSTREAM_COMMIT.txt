@@ -1,0 +1,3 @@
+Original source: https://github.com/HUST-SLOW/AnomalyNCD.git
+Imported upstream SHA: 9351c5daab246ff5db6841fde1689000d4f706f0
+Copy type: shallow default-branch snapshot
