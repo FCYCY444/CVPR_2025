@@ -1,0 +1,3 @@
+Original source: https://github.com/AI4Math-ShanZhang/OWOBJ.git
+Imported upstream SHA: f5c583e39593168e2313c149ba69801d79619f42
+Copy type: shallow default-branch snapshot

@@ -18,3 +18,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: cropr | https://github.com/benbergner/cropr.git | upstream `fa259e9030f5fddf4721ac75cdd18561524de6f9` | license: MIT
 - **IMPORTED**: QwT | https://github.com/wujx2001/QwT.git | upstream `8a927da86be764a85b7d552bcdfa937af8211f90` | license: Apache-2.0
 - **IMPORTED**: APHQ-ViT | https://github.com/GoatWu/APHQ-ViT.git | upstream `84c9fde5fbdf9fc85561ab7c0898b75c8e5ec381` | license: Apache-2.0
+- **IMPORTED**: OWOBJ | https://github.com/AI4Math-ShanZhang/OWOBJ.git | upstream `f5c583e39593168e2313c149ba69801d79619f42` | license: Apache-2.0（上游文件名为 LICENCE）
