@@ -1,0 +1,3 @@
+Original source: https://github.com/vladan-stojnic/LPOSS.git
+Imported upstream SHA: e489a7445528922ddfe4e39631ef2fe34827c873
+Copy type: shallow default-branch snapshot
