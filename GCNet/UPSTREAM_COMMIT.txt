@@ -1,0 +1,3 @@
+Original source: https://github.com/gyyang23/GCNet.git
+Imported upstream SHA: 8b4c0abf82cfe13a39ae10d8431a554fc5b3284b
+Copy type: shallow default-branch snapshot
