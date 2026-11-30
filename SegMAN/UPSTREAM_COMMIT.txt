@@ -1,0 +1,3 @@
+Original source: https://github.com/yunxiangfu2001/SegMAN.git
+Imported upstream SHA: 9ced66ab27f23b0dbc1b0a2fe0ba42e133c55ac8
+Copy type: shallow default-branch snapshot
