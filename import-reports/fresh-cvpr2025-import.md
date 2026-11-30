@@ -40,3 +40,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: vCLR | https://github.com/Visual-AI/vCLR.git | upstream `aa17e9fecbd108e29aef4c96eb99dba7d8328fd7` | license: MIT
 - **IMPORTED**: LPOSS | https://github.com/vladan-stojnic/LPOSS.git | upstream `e489a7445528922ddfe4e39631ef2fe34827c873` | license: MIT
 - **IMPORTED**: MaskAdapter | https://github.com/hustvl/MaskAdapter.git | upstream `c0516d8a548d90055c3dca7f2a9b4281a4da842f` | license: Apache-2.0
+- **IMPORTED**: BHViT | https://github.com/IMRL/BHViT.git | upstream `4093f5bcea5750e1548ad0b0a4e2920f6caf7cab` | license: MIT

@@ -1,0 +1,3 @@
+Original source: https://github.com/IMRL/BHViT.git
+Imported upstream SHA: 4093f5bcea5750e1548ad0b0a4e2920f6caf7cab
+Copy type: shallow default-branch snapshot
