@@ -1,0 +1,3 @@
+Original source: https://github.com/lewandofskee/MobileMamba.git
+Imported upstream SHA: 0980f48a23d232e0f2e86e740eccab038c8fd760
+Copy type: shallow default-branch snapshot
