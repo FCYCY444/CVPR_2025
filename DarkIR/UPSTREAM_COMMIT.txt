@@ -1,0 +1,3 @@
+Original source: https://github.com/cidautai/DarkIR.git
+Imported upstream SHA: 0910291157ad04f210481a002cf6bb480f6a7f18
+Copy type: shallow default-branch snapshot

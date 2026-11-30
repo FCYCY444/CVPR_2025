@@ -28,3 +28,5 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: GroupMamba | https://github.com/Amshaker/GroupMamba.git | upstream `c1800ed262e995de3c645348e7e0202e8385f334` | license: MIT
 - **IMPORTED**: HVI-CIDNet | https://github.com/Fediory/HVI-CIDNet.git | upstream `eb43d7d91e9a336c66856824ff9e4603ae41f408` | license: MIT
 - **IMPORTED**: ReRAW | https://github.com/SonyResearch/ReRAW.git | upstream `e2b7ba2e3a52bcac1c8dcceefdc24ecb0ad18204` | license: MIT
+- **Omitted file >20 MiB**: DarkIR/assets/qualis_realblur_night.jpg
+- **IMPORTED**: DarkIR | https://github.com/cidautai/DarkIR.git | upstream `0910291157ad04f210481a002cf6bb480f6a7f18` | license: MIT
