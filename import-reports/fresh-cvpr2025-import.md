@@ -6,3 +6,4 @@ Only the 39 licensed sources in the two newly uploaded November 30, 2026 lists a
 - **IMPORTED**: MDP | https://github.com/NVlabs/MDP.git | upstream `cd864bff952411618b6fe4f8c4f6114c0c415d5e` | license: Apache-2.0；含 HALP 相关代码，README 限制其非商业研究/评估用途
 - **IMPORTED**: FDConv | https://github.com/Linwei-Chen/FDConv.git | upstream `bf7a33d4f39ac7ea8172158f5628107fcaaba469` | license: MIT
 - **IMPORTED**: GCNet | https://github.com/gyyang23/GCNet.git | upstream `8b4c0abf82cfe13a39ae10d8431a554fc5b3284b` | license: MIT
+- **IMPORTED**: BoltzFormer | https://github.com/microsoft/BoltzFormer.git | upstream `c68c5f53f617b3d42f608401be27088df76a53ce` | license: Apache-2.0

@@ -1,0 +1,3 @@
+Original source: https://github.com/microsoft/BoltzFormer.git
+Imported upstream SHA: c68c5f53f617b3d42f608401be27088df76a53ce
+Copy type: shallow default-branch snapshot
